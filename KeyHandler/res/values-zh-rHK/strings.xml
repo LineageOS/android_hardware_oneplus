@@ -6,4 +6,5 @@
 <resources>
     <string name="alert_slider_mode_none">無</string>
     <string name="alert_slider_mode_dnd_alarms_only">僅限鬧鐘</string>
+    <string name="alert_slider_mute_media_title">將媒體靜音</string>
 </resources>
