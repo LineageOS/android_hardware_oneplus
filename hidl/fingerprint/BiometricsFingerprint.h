@@ -26,6 +26,8 @@
 #include <hidl/Status.h>
 #include <log/log.h>
 
+#include <mutex>
+
 #include <vendor/oneplus/fingerprint/extension/1.0/IVendorFingerprintExtensions.h>
 
 namespace android {
